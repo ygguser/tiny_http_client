@@ -27,7 +27,7 @@ static RUSTLS_INIT: Once = Once::new();
 #[cfg(all(target_os = "linux", not(feature = "linux-native-tls")))]
 fn init_rustls() {
     RUSTLS_INIT.call_once(|| {
-        rustls::crypto::ring::default_provider()
+        rustls::crypto::aws_lc_rs::default_provider()
             .install_default()
             .expect("Failed to install rustls crypto provider");
     });

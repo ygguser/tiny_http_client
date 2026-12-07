@@ -25,6 +25,13 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 ### Security
 - in case of vulnerabilities.
 -->
+
+## [0.1.4] - 2026-12-07
+
+### Changed
+
+- Replaced `ring` with `aws-lc-rs` as the Rustls crypto provider
+
 ## [0.1.3] - 2026-08-22
 
 ### Changed
